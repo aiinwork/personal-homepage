@@ -174,12 +174,21 @@ const navbar = document.querySelector('.navbar');
 const sections = document.querySelectorAll('section');
 const navLinks = document.querySelectorAll('.nav-link');
 
+const heroScroll = document.querySelector('.hero-scroll');
+
 window.addEventListener('scroll', () => {
     // Navbar shadow
     if (window.scrollY > 50) {
         navbar.classList.add('scrolled');
     } else {
         navbar.classList.remove('scrolled');
+    }
+
+    // Hide scroll indicator after scrolling past hero
+    if (heroScroll && window.scrollY > window.innerHeight * 0.3) {
+        heroScroll.classList.add('hidden');
+    } else if (heroScroll) {
+        heroScroll.classList.remove('hidden');
     }
 
     // Active nav link
