@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zhang San - Full Stack Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">ZS<span class="accent">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- Particle Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-avatar">
+                <div class="avatar-ring"></div>
+                <div class="avatar-inner">
+                    <span>ZS</span>
+                </div>
+            </div>
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-title">
+                <span class="title-text">Zhang San</span>
+                <span class="title-cursor">|</span>
+            </h1>
+            <div class="hero-subtitle">
+                <span class="static-text">I build </span>
+                <span class="typing-text"></span>
+            </div>
+            <p class="hero-desc">
+                Passionate about creating elegant, performant web experiences with modern technologies.
+            </p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn btn-primary">
+                    <i class="fas fa-rocket"></i> View My Work
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <i class="fas fa-paper-plane"></i> Get In Touch
+                </a>
+            </div>
+            <div class="hero-scroll">
+                <span>Scroll Down</span>
+                <div class="scroll-mouse">
+                    <div class="scroll-dot"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-header">
+            <h2 class="section-title">About Me</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="about-grid">
+            <div class="about-card glass-card">
+                <div class="card-icon"><i class="fas fa-user-astronaut"></i></div>
+                <h3>Who I Am</h3>
+                <p>A full-stack developer with 5+ years of experience crafting digital products. I thrive at the intersection of design and engineering, building software that's both beautiful and functional.</p>
+            </div>
+            <div class="about-card glass-card">
+                <div class="card-icon"><i class="fas fa-lightbulb"></i></div>
+                <h3>What I Do</h3>
+                <p>From responsive front-end interfaces to scalable back-end architecture — I build complete web solutions. Open source contributor, tech blogger, and lifelong learner.</p>
+            </div>
+            <div class="about-card glass-card">
+                <div class="card-icon"><i class="fas fa-compass"></i></div>
+                <h3>My Journey</h3>
+                <p>Started with HTML/CSS in college, fell in love with JavaScript, and never looked back. Now exploring Rust, WebAssembly, and the future of the web platform.</p>
+            </div>
+        </div>
+        <div class="about-stats">
+            <div class="stat-item">
+                <span class="stat-number" data-target="5">0</span><span>+</span>
+                <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="50">0</span><span>+</span>
+                <span class="stat-label">Projects Done</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="30">0</span><span>+</span>
+                <span class="stat-label">Happy Clients</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="2000">0</span><span>+</span>
+                <span class="stat-label">GitHub Stars</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="section-header">
+            <h2 class="section-title">My Skills</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-category glass-card">
+                <h3><i class="fas fa-code"></i> Frontend</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">Vue.js</span>
+                    <span class="skill-tag">TypeScript</span>
+                    <span class="skill-tag">Next.js</span>
+                    <span class="skill-tag">Tailwind CSS</span>
+                    <span class="skill-tag">Three.js</span>
+                </div>
+            </div>
+            <div class="skill-category glass-card">
+                <h3><i class="fas fa-server"></i> Backend</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Node.js</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">Go</span>
+                    <span class="skill-tag">PostgreSQL</span>
+                    <span class="skill-tag">Redis</span>
+                    <span class="skill-tag">GraphQL</span>
+                </div>
+            </div>
+            <div class="skill-category glass-card">
+                <h3><i class="fas fa-cloud"></i> DevOps</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Docker</span>
+                    <span class="skill-tag">Kubernetes</span>
+                    <span class="skill-tag">AWS</span>
+                    <span class="skill-tag">CI/CD</span>
+                    <span class="skill-tag">Terraform</span>
+                    <span class="skill-tag">Linux</span>
+                </div>
+            </div>
+        </div>
+        <div class="skill-bars">
+            <div class="skill-bar-item">
+                <div class="skill-bar-info">
+                    <span>React / Vue</span><span>95%</span>
+                </div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" style="--width: 95%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+                <div class="skill-bar-info">
+                    <span>Node.js / Backend</span><span>90%</span>
+                </div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" style="--width: 90%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+                <div class="skill-bar-info">
+                    <span>Database Design</span><span>85%</span>
+                </div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" style="--width: 85%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+                <div class="skill-bar-info">
+                    <span>Cloud / DevOps</span><span>80%</span>
+                </div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" style="--width: 80%"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="section-header">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card glass-card">
+                <div class="project-image">
+                    <div class="project-img-placeholder">
+                        <i class="fas fa-cloud-sun"></i>
+                    </div>
+                    <div class="project-overlay">
+                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>WeatherFlow</h3>
+                    <p>Real-time weather dashboard with beautiful data visualizations and interactive maps.</p>
+                    <div class="project-tags">
+                        <span>React</span><span>D3.js</span><span>Node.js</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card glass-card">
+                <div class="project-image">
+                    <div class="project-img-placeholder">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="project-overlay">
+                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>ChatSync</h3>
+                    <p>Real-time messaging platform with end-to-end encryption and rich media support.</p>
+                    <div class="project-tags">
+                        <span>Vue.js</span><span>Socket.io</span><span>MongoDB</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card glass-card">
+                <div class="project-image">
+                    <div class="project-img-placeholder">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <div class="project-overlay">
+                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>TaskBoard Pro</h3>
+                    <p>Kanban-style project management tool with team collaboration features.</p>
+                    <div class="project-tags">
+                        <span>Next.js</span><span>Prisma</span><span>PostgreSQL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-header">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info glass-card">
+                <h3>Let's talk!</h3>
+                <p>I'm always open to new opportunities, collaborations, and interesting projects. Feel free to reach out!</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>hello@zhangsan.dev</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Beijing, China</span>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                </div>
+            </div>
+            <div class="contact-form glass-card">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <span>Built with ❤️ by Zhang San &copy; 2026</span>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
